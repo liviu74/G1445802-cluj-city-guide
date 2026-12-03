@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cluj-Napoca City Guide - Favourites</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Cluj City Guide</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="favourites.html" class="active">Favourites</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>My Saved Favourites</h2>
+    <p id="favourites-count" style="margin-bottom: 20px; font-weight: bold;">Total Saved: 0</p>
+
+    <div class="cards-container" id="favourites-list"></div>
+  </main>
+
+  <div class="modal" id="details-modal">
+    <div class="modal-box">
+      <h3 id="modal-title">Attraction Name</h3>
+      <p id="modal-category" class="location-text"></p>
+      <img id="modal-img" src="../media/piata-unirii.jpg" alt="Attraction photo">
+      <p id="modal-desc"></p>
+      <button type="button" class="btn" id="close-modal" style="margin-top: 15px;">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Cluj-Napoca City Guide | Student ID: G1445802</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
